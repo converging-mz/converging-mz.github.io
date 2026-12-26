@@ -1,0 +1,15 @@
+/* Optional light palette. The dark theme keeps its own colors. */
+:root {
+  --global-base-color: #665146;
+  --global-bg-color: #e6eff4;
+  --global-footer-bg-color: #dce8ef;
+  --global-border-color: #cad9e0;
+  --global-dark-border-color: #aebfc9;
+  --global-code-background-color: #dce8ef;
+  --global-link-color: #5d301d;
+  --global-link-color-hover: #40241b;
+  --global-heading-color: #40241b;
+  --global-text-color: #585858;
+  --global-text-color-light: #646464;
+  --global-thead-color: #d5e3ea;
+}
